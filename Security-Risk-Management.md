@@ -1,7 +1,8 @@
-INFORMATION SECURITY RISK MANAGEMENT
-Risk ID: RISK-001
-Asset: Company Email System
-Threat: Phishing Attack
+# INFORMATION SECURITY RISK MANAGEMENT
+
+**Risk ID:** RISK-001
+**Asset:** Company Email System
+**Threat:** Phishing Attack
 Vulnerability: Lack of Security Awareness Training
 Likelihood: High
 Impact: High
