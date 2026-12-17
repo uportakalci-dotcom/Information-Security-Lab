@@ -36,17 +36,15 @@ für Informationssicherheitsrisiken.
 
 **Risikostufe:** Hoch
 
-**Begründung:**
+**Risikowert:** 3 × 3 = 9
 
-Im fiktiven Szenario wird angenommen,
-dass Mitarbeitende verdächtige E-Mails
-nicht zuverlässig erkennen.
+Der berechnete Risikowert beträgt 9
+und entspricht der Risikostufe Hoch.
 
-Dadurch können Phishing-Angriffe erfolgreich sein
-und vertrauliche Unternehmensinformationen gefährden.
-
-Die Risikoeinstufung ist beispielhaft
-und wurde nicht anhand realer Daten validiert.
+Die Bewertung erfolgt nach der vereinfachten
+3×3-Risikobewertungsmethode, die im Dokument
+[Risk-Assessment.md](Risk-Assessment.md)
+beschrieben ist.
 
 ## 4. Risikobehandlung
 
