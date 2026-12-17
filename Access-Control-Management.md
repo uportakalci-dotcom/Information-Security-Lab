@@ -1,98 +1,225 @@
-# Access Control Management
+# Zugriffs- und Berechtigungsmanagement
 
-## Project Overview
+## 1. Projektübersicht
 
-This project demonstrates Role-Based Access Control (RBAC)
-for a fictional IT services company.
+Dieses Dokument beschreibt ein beispielhaftes
+Konzept für rollenbasierte Zugriffskontrolle (RBAC)
+im fiktiven Unternehmen SecureTech GmbH.
 
-## Company Information
+Ziel ist es, den Zugriff auf Unternehmenssysteme
+und vertrauliche Informationen auf berechtigte
+Personen zu beschränken.
 
-Company Name: SecureTech GmbH
+## 2. Unternehmensinformationen
 
-Industry: IT Services
+**Unternehmen:** SecureTech GmbH (fiktiv)
 
-Number of Employees: 50
+**Branche:** IT-Dienstleistungen
 
-## Objective
+**Anzahl der Mitarbeitenden:** 50
 
-The objective of this project is to ensure that employees
-have access only to the systems and information required
-for their job responsibilities.
+## 3. Zielsetzung
 
-## Role-Based Access Control (RBAC)
+Die Mitarbeitenden sollen ausschließlich
+die Zugriffsberechtigungen erhalten,
+die sie zur Erfüllung ihrer Aufgaben benötigen.
 
-RBAC assigns access permissions based on employee roles.
+Nicht benötigte Berechtigungen sollen
+entzogen oder angepasst werden.
 
-## Defined User Roles
+## 4. Rollenbasierte Zugriffskontrolle (RBAC)
 
-### Role 1: IT Administrator
+Beim Role-Based Access Control werden
+Zugriffsberechtigungen anhand definierter
+Rollen und Verantwortlichkeiten vergeben.
 
-Responsibilities:
-- Manage IT systems
-- Maintain servers
-- Manage user accounts
+Die Berechtigungen richten sich nach
+den jeweiligen beruflichen Aufgaben.
 
-Access Level: Administrative access to authorized IT systems
+## 5. Definierte Benutzerrollen
 
-### Role 2: HR Employee
+### Rolle 1: IT-Administrator
 
-Responsibilities:
-- Manage employee records
-- Process HR documentation
+**Aufgaben:**
 
-Access Level: Authorized HR systems only
+- IT-Systeme verwalten
+- Server und Anwendungen betreuen
+- Benutzerkonten administrieren
 
-### Role 3: Regular Employee
+**Zugriffsberechtigung:**
 
-Responsibilities:
-- Perform daily work activities
-- Use approved business applications
+Administrativer Zugriff auf ausdrücklich
+freigegebene IT-Systeme.
 
-Access Level: Standard user access
+Kein allgemeiner Zugriff auf vertrauliche
+Personal- oder Gehaltsdaten.
 
-## Security Principle
+### Rolle 2: Personalabteilung (HR)
 
-Least Privilege
+**Aufgaben:**
 
-Employees should receive only the minimum access
-permissions necessary to perform their assigned duties.
+- Personalunterlagen verwalten
+- Mitarbeiterdaten bearbeiten
+- Personalprozesse unterstützen
 
-## Implementation Status
+**Zugriffsberechtigung:**
 
-Status: Planned
+Zugriff auf freigegebene HR-Systeme
+und erforderliche Personalinformationen.
 
-This project is a documentation exercise.
-No access permissions have been configured in a real company.
+### Rolle 3: Mitarbeitende
 
-## Access Control Matrix
+**Aufgaben:**
 
-The following matrix defines access permissions
-for different employee roles.
+- Tägliche Arbeitsaufgaben erledigen
+- Freigegebene Geschäftsanwendungen nutzen
 
-| Role | IT Systems | HR Records | Business Applications |
-|------|------------|------------|-----------------------|
-| IT Administrator | Admin | No Access | User |
-| HR Employee | No Access | Read/Write | User |
-| Regular Employee | No Access | No Access | User |
+**Zugriffsberechtigung:**
 
-## Access Permission Definitions
+Standardzugriff auf Anwendungen,
+die für die jeweilige Tätigkeit erforderlich sind.
 
-### Admin
-Full administrative access to authorized systems.
+## 6. Prinzip der minimalen Rechtevergabe
 
-### Read/Write
-Permission to view and modify authorized information.
+Das Least-Privilege-Prinzip bedeutet,
+dass Benutzerinnen und Benutzer nur
+die notwendigen Zugriffsrechte erhalten.
 
-### User
-Standard access to approved applications.
+Auch administrative Berechtigungen
+müssen auf die erforderlichen
+Aufgaben und Systeme begrenzt werden.
 
-### No Access
-Access is not permitted.
+## 7. Umgang mit Rollenwechseln
 
-## Access Control Review
+Bei einem Wechsel der Abteilung oder
+der beruflichen Aufgaben müssen
+bestehende Berechtigungen überprüft werden.
 
-Access permissions should be reviewed regularly
-to ensure employees have only the permissions
-required for their job responsibilities.
+Nicht mehr benötigte Zugriffsrechte
+sollen entzogen werden.
 
-Status: Planned
+Neue Berechtigungen dürfen nur nach
+entsprechender Freigabe vergeben werden.
+
+## 8. Projektstatus
+
+**Dokumentationsstatus:** In Bearbeitung
+
+**Umsetzungsstatus:** Geplant
+
+Dieses Dokument beschreibt ein
+fiktives Berechtigungskonzept.
+
+In einer realen Unternehmensumgebung
+wurden keine Zugriffsrechte eingerichtet,
+geändert oder entfernt.
+
+## 9. Berechtigungsmatrix
+
+Die folgende Matrix zeigt die beispielhaften
+Zugriffsberechtigungen der definierten
+Benutzerrollen im Unternehmen SecureTech GmbH.
+
+| Benutzerrolle | IT-Systeme | Personal- und Gehaltsdaten | Geschäftsanwendungen |
+|---|---|---|---|
+| IT-Administrator | Administration | Kein Zugriff | Standardzugriff |
+| Personalabteilung (HR) | Kein administrativer Zugriff | Lesen/Schreiben | Standardzugriff |
+| Mitarbeitende | Kein administrativer Zugriff | Kein Zugriff | Standardzugriff |
+
+### Erklärung der Berechtigungen
+
+**Administration:**
+
+Administrative Rechte für ausdrücklich
+freigegebene IT-Systeme.
+
+**Lesen/Schreiben:**
+
+Berechtigung zum Lesen und Bearbeiten
+freigegebener Informationen.
+
+**Standardzugriff:**
+
+Nutzung von Anwendungen im Rahmen
+der jeweiligen beruflichen Aufgaben.
+
+**Kein Zugriff:**
+
+Der Zugriff auf die betreffenden
+Informationen ist nicht erlaubt.
+
+### Grundsatz
+
+Alle Berechtigungen müssen nach
+dem Least-Privilege-Prinzip vergeben werden.
+
+Zusätzliche Zugriffsrechte benötigen
+eine entsprechende Begründung und Freigabe.
+
+Die Matrix ist ein vereinfachtes Beispiel
+und wurde nicht in realen Systemen umgesetzt.
+
+## 10. Regelmäßige Zugriffsüberprüfung
+
+Die Zugriffsberechtigungen der Mitarbeitenden
+sollen regelmäßig überprüft werden.
+
+Ziel ist es, nicht mehr benötigte oder
+unangemessene Zugriffsrechte zu erkennen
+und zu entfernen.
+
+### Geplante Kontrollmaßnahmen
+
+- Benutzerkonten regelmäßig überprüfen
+- Nicht mehr benötigte Berechtigungen entziehen
+- Administratorrechte kontrollieren
+- Berechtigungen bei Rollenwechseln anpassen
+- Zugänge ausgeschiedener Mitarbeitender deaktivieren
+- Ergebnisse der Überprüfungen dokumentieren
+
+**Vorgeschlagenes Prüfintervall:**
+Alle drei Monate
+
+**Verantwortlich:**
+IT-Sicherheitsteam und zuständige Fachabteilungen
+
+**Umsetzungsstatus:** Geplant
+
+## 11. Genehmigung von Zugriffsrechten
+
+Neue Zugriffsberechtigungen dürfen
+nur nach entsprechender Genehmigung
+vergeben werden.
+
+### Vorgeschlagener Ablauf
+
+1. Mitarbeitende beantragen eine Berechtigung.
+
+2. Die zuständige Führungskraft prüft
+   die geschäftliche Notwendigkeit.
+
+3. Der Antrag wird genehmigt oder abgelehnt.
+
+4. Die IT-Abteilung setzt genehmigte
+   Berechtigungen um.
+
+5. Die Berechtigungsvergabe wird dokumentiert.
+
+## 12. Fazit und Projektstatus
+
+Dieses Lernprojekt beschreibt ein
+beispielhaftes Konzept für ein
+rollenbasiertes Berechtigungsmanagement.
+
+Die definierten Rollen und Berechtigungen
+orientieren sich am Least-Privilege-Prinzip.
+
+**Dokumentationsstatus:** Abgeschlossen
+
+**Umsetzungsstatus:** Geplant
+
+Die beschriebenen Maßnahmen wurden
+nicht in realen Unternehmenssystemen umgesetzt.
+
+Dieses Dokument dient ausschließlich
+Lern- und Übungszwecken.
