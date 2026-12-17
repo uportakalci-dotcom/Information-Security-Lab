@@ -1,170 +1,322 @@
-# Security Audit & Final Project
+# Informationssicherheitsaudit – Abschlussprojekt
 
-## Project Overview
+## 1. Projektübersicht
 
-This project demonstrates a simulated information
-security audit for a fictional IT services company.
+Dieses Dokument beschreibt eine simulierte
+Überprüfung der Informationssicherheitsdokumentation
+im fiktiven Unternehmen SecureTech GmbH.
 
-The audit is based on previous information
-security documentation projects.
+Das Abschlussprojekt basiert auf den zuvor
+erstellten Dokumentationen zu Risiken,
+Sicherheitsmaßnahmen und Sicherheitsprozessen.
 
-## Company Information
+Ziel ist es, mögliche Schwachstellen
+und Verbesserungspotenziale zu identifizieren.
 
-Company Name: SecureTech GmbH
+## 2. Unternehmensinformationen
 
-Industry: IT Services
+**Unternehmen:** SecureTech GmbH (fiktiv)
 
-Number of Employees: 50
+**Branche:** IT-Dienstleistungen
 
-## Audit Information
+**Anzahl der Mitarbeitenden:** 50
 
-Audit ID: AUD-001
+## 3. Auditinformationen
 
-Audit Type: Simulated Internal Security Audit
+**Audit-ID:** AUD-001
 
-Audit Framework: ISO/IEC 27001:2022
+**Auditart:** Simulierte interne Dokumentationsprüfung
 
-Audit Status: Documentation Review
+**Referenz:** ISO/IEC 27001:2022
 
-## Audit Objective
+**Auditstatus:** Simulierte Dokumentationsprüfung abgeschlossen
 
-The objective of this project is to review
-information security risks, proposed security
-controls, access management, and vulnerability
-management documentation.
+**Durchführungsart:** Dokumentenbasierte Simulation
 
-## Audit Scope
+## 4. Auditziele
 
-The simulated audit includes:
+Ziel dieses Projekts ist es,
+die vorhandene Informationssicherheitsdokumentation
+systematisch zu überprüfen.
 
-1. Risk Assessment
-2. Security Risk Management
-3. Security Incident Response
-4. ISO 27001 Security Controls
-5. Access Control Management
-6. Vulnerability Management
+Dabei sollen insbesondere folgende
+Bereiche betrachtet werden:
 
-## Audit Methodology
+- Identifizierung und Bewertung von Risiken
+- Planung geeigneter Sicherheitsmaßnahmen
+- Behandlung von Sicherheitsvorfällen
+- Verwaltung von Zugriffsberechtigungen
+- Management technischer Schwachstellen
 
-The audit consists of the following activities:
+Zusätzlich sollen mögliche Verbesserungen
+und Korrekturmaßnahmen dokumentiert werden.
 
-1. Review information security documentation.
-2. Identify potential security control gaps.
-3. Evaluate documented security risks.
-4. Review proposed security controls.
-5. Document findings and recommendations.
+## 5. Auditumfang
 
-## Audit Limitations
+Die simulierte Überprüfung umfasst
+folgende Projektbereiche:
 
-This project is based on a fictional company.
+1. Risikobewertung
+2. Informationssicherheits-Risikomanagement
+3. Behandlung von Sicherheitsvorfällen
+4. ISO 27001 Sicherheitsmaßnahmen
+5. Zugriffs- und Berechtigungsmanagement
+6. Schwachstellenmanagement
 
-No real company systems have been audited.
+Die Überprüfung konzentriert sich
+auf die erstellten Projektdokumentationen.
 
-No employee interviews, technical tests,
-or security control effectiveness assessments
-have been performed.
+## 6. Auditmethodik
 
-The documentation does not demonstrate
-ISO 27001 certification or compliance.
+Die simulierte Überprüfung erfolgt
+anhand folgender Schritte:
 
-## Audit Status
+1. Vorhandene Dokumentationen sichten.
+2. Dokumentierte Risiken identifizieren.
+3. Geplante Sicherheitsmaßnahmen analysieren.
+4. Mögliche Dokumentationslücken erkennen.
+5. Beispielhafte Auditfeststellungen formulieren.
+6. Geeignete Verbesserungsmaßnahmen empfehlen.
 
-Status: Simulated Documentation Review
+Die Ergebnisse werden in einem
+strukturierten Auditbericht dokumentiert.
 
-Final Findings: Documented - Simulated
+Es werden keine technischen Tests
+oder Prüfungen realer Systeme durchgeführt.
 
-## Audit Findings & Recommendations
+## 7. Beispielhafte Auditfeststellungen
 
-The following findings are based on a simulated
-security audit of SecureTech GmbH.
+Die folgenden Feststellungen basieren
+auf einem simulierten Informationssicherheitsaudit
+der fiktiven SecureTech GmbH.
 
-These are illustrative findings, not verified
-nonconformities of a real organization.
+Sie beschreiben angenommene Schwachstellen
+und Verbesserungspotenziale.
 
-### Finding 1: Missing Security Updates
+Es wurden keine Feststellungen durch
+Prüfungen realer Unternehmenssysteme bestätigt.
 
-Finding ID: AUD-F001
+### Feststellung 1: Fehlende Sicherheitsupdates
 
-Related Project: Vulnerability Management
+**Feststellungs-ID:** AUD-001
 
-Risk Level: High
+**Zugehöriges Projekt:** Schwachstellenmanagement
 
-Observation:
-The fictional company server has missing
-security updates.
+**Verknüpfte Schwachstelle:** VUL-001
 
-Potential Impact:
-Known vulnerabilities may be exploited.
+**Angenommene Risikostufe:** Hoch
 
-Recommendation:
-Apply approved security patches and
-verify successful installation.
+**Beobachtung:**
 
-Status: Open - Simulated
+Im fiktiven Szenario fehlen auf einem
+Unternehmensserver wichtige Sicherheitsupdates.
 
-### Finding 2: Weak Authentication
+**Mögliche Auswirkungen:**
 
-Finding ID: AUD-F002
+Angreifer könnten bekannte Sicherheitslücken
+ausnutzen und unbefugten Zugriff erhalten.
 
-Related Project: ISO 27001 Security Controls
+**Empfohlene Maßnahmen:**
 
-Risk Level: Medium
+- Fehlende Sicherheitsupdates identifizieren
+- Updates kontrolliert installieren
+- Erfolgreiche Installation überprüfen
+- Ergebnisse dokumentieren
 
-Observation:
-Some fictional employee accounts use
-weak passwords.
+**Vorgeschlagene Verantwortung:** IT-Administration
 
-Potential Impact:
-Unauthorized access to company systems.
+**Status:** Offen - Simuliert
 
-Recommendation:
-Implement strong authentication controls
-and multi-factor authentication (MFA).
+### Feststellung 2: Schwache Authentifizierung
 
-Status: Open - Simulated
+**Feststellungs-ID:** AUD-002
 
-### Finding 3: Access Control Review
+**Zugehöriges Projekt:** ISO 27001 Sicherheitsmaßnahmen
 
-Finding ID: AUD-F003
+**Verknüpfte Schwachstelle:** VUL-002
 
-Related Project: Access Control Management
+**Angenommene Risikostufe:** Mittel
 
-Risk Level: Medium
+**Beobachtung:**
 
-Observation:
-Periodic access reviews have not been
-demonstrated in the fictional scenario.
+Im fiktiven Szenario verwenden einige
+Mitarbeitende schwache Passwörter.
 
-Potential Impact:
-Employees may retain unnecessary
-access permissions.
+Die Einführung zusätzlicher
+Authentifizierungsmaßnahmen ist geplant.
 
-Recommendation:
-Establish periodic access reviews and
-document approval of user permissions.
+**Mögliche Auswirkungen:**
 
-Status: Open - Simulated
+Unbefugte Personen könnten Zugriff
+auf Unternehmensbenutzerkonten erhalten.
 
-## Audit Findings Summary
+**Empfohlene Maßnahmen:**
 
-Total Findings: 3
+- Sichere Passwortregeln festlegen
+- Multi-Faktor-Authentifizierung einführen
+- Mitarbeitende regelmäßig sensibilisieren
+- Authentifizierungseinstellungen überprüfen
 
-High Risk Findings: 1
+**Vorgeschlagene Verantwortung:** IT-Sicherheitsteam
 
-Medium Risk Findings: 2
+**Status:** Offen - Simuliert
 
-Low Risk Findings: 0
+### Feststellung 3: Überprüfung von Zugriffsrechten
 
-## Audit Conclusion
+**Feststellungs-ID:** AUD-003
 
-The simulated review identified three
-potential information security improvement areas.
+**Zugehöriges Projekt:** Zugriffs- und Berechtigungsmanagement
 
-Recommended security controls have been
-documented but not implemented or tested.
+**Angenommene Risikostufe:** Mittel
 
-Further verification would be required
-before determining actual control effectiveness.
+**Beobachtung:**
 
-This project does not represent a real
-ISO 27001 internal audit or certification.
+Im fiktiven Szenario besteht das Risiko,
+dass Zugriffsberechtigungen nach einem
+Rollenwechsel nicht rechtzeitig angepasst werden.
+
+**Mögliche Auswirkungen:**
+
+Mitarbeitende könnten weiterhin
+über nicht benötigte Zugriffsrechte verfügen.
+
+**Empfohlene Maßnahmen:**
+
+- Zugriffsberechtigungen regelmäßig überprüfen
+- Nicht mehr benötigte Rechte entziehen
+- Rollenwechsel dokumentieren
+- Berechtigungsänderungen genehmigen lassen
+
+**Vorgeschlagene Verantwortung:**
+IT-Administration und zuständige Fachabteilungen
+
+**Status:** Offen - Simuliert
+
+## 8. Zusammenfassung der Auditfeststellungen
+
+Im Rahmen der simulierten Dokumentationsprüfung
+wurden drei beispielhafte Auditfeststellungen
+formuliert.
+
+| Feststellungs-ID | Beschreibung | Risikostufe | Status |
+|---|---|---|---|
+| AUD-001 | Fehlende Sicherheitsupdates | Hoch | Offen |
+| AUD-002 | Schwache Authentifizierung | Mittel | Offen |
+| AUD-003 | Überprüfung von Zugriffsrechten | Mittel | Offen |
+
+### Zusammenfassung
+
+**Anzahl der Feststellungen:** 3
+
+**Hohes Risiko:** 1
+
+**Mittleres Risiko:** 2
+
+**Niedriges Risiko:** 0
+
+Alle Bewertungen beziehen sich ausschließlich
+auf die fiktiven Szenarien dieses Lernprojekts.
+
+## 9. Korrekturmaßnahmen und Nachverfolgung
+
+Für die dokumentierten Auditfeststellungen
+werden geeignete Verbesserungsmaßnahmen
+vorgeschlagen.
+
+### Korrekturmaßnahme 1: Patch-Management
+
+**Feststellungs-ID:** AUD-001
+
+**Verantwortlich:** IT-Administration
+
+**Geplante Maßnahme:**
+
+Fehlende Sicherheitsupdates identifizieren,
+kontrolliert installieren und den Erfolg
+der Aktualisierung überprüfen.
+
+**Umsetzungsstatus:** Geplant
+
+### Korrekturmaßnahme 2: Sichere Authentifizierung
+
+**Feststellungs-ID:** AUD-002
+
+**Verantwortlich:** IT-Sicherheitsteam
+
+**Geplante Maßnahme:**
+
+Starke Authentifizierungsverfahren
+und Multi-Faktor-Authentifizierung
+für geeignete Benutzerkonten einführen.
+
+**Umsetzungsstatus:** Geplant
+
+### Korrekturmaßnahme 3: Berechtigungsmanagement
+
+**Feststellungs-ID:** AUD-003
+
+**Verantwortlich:** IT-Administration
+und zuständige Fachabteilungen
+
+**Geplante Maßnahme:**
+
+Zugriffsberechtigungen regelmäßig
+überprüfen und nicht mehr benötigte
+Berechtigungen entziehen.
+
+**Umsetzungsstatus:** Geplant
+
+### Nachverfolgung der Maßnahmen
+
+Nach einer tatsächlichen Umsetzung
+müssten die Maßnahmen überprüft werden.
+
+Dabei sollten folgende Informationen
+dokumentiert werden:
+
+- Verantwortliche Personen
+- Vereinbarte Umsetzungstermine
+- Durchgeführte Maßnahmen
+- Ergebnisse der Wirksamkeitsprüfung
+- Verbleibende Risiken
+
+Eine Auditfeststellung sollte erst
+nach geeigneter Überprüfung
+als abgeschlossen dokumentiert werden.
+
+## 10. Auditfazit und Projektstatus
+
+Die simulierte Dokumentationsprüfung
+zeigt beispielhafte Verbesserungsmöglichkeiten
+im Informationssicherheitsmanagement
+der fiktiven SecureTech GmbH.
+
+Die identifizierten Handlungsfelder betreffen:
+
+- Sicherheitsupdates
+- Sichere Authentifizierung
+- Zugriffs- und Berechtigungsmanagement
+
+Für alle drei Auditfeststellungen
+wurden Verbesserungsmaßnahmen vorgeschlagen.
+
+**Dokumentationsstatus:** Abgeschlossen
+
+**Auditfeststellungen:** Offen - Simuliert
+
+**Umsetzungsstatus:** Maßnahmen geplant
+
+Es wurden keine realen Unternehmenssysteme
+geprüft oder technische Sicherheitsmaßnahmen
+umgesetzt.
+
+Die beschriebenen Feststellungen stellen
+keine nachgewiesenen Normabweichungen dar.
+
+Dieses Lernprojekt ist kein tatsächliches
+internes Audit und keine
+ISO/IEC-27001-Zertifizierungsprüfung.
+
+Es dient ausschließlich der fachlichen
+Weiterbildung und der Demonstration
+dokumentierter Informationssicherheitsprozesse.
