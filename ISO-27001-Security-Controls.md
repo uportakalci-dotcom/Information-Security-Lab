@@ -136,7 +136,7 @@ auf berechtigte Personen beschränken.
 
 **Kategorie:** Technologische Maßnahmen
 
-**Zugeordnetes Risiko:** Schwache Passwörter
+**Zugeordnetes Risiko:** Schwache Passwörter und unzureichende Authentifizierung
 
 **Ziel:**
 Das Risiko unbefugter Kontoanmeldungen
