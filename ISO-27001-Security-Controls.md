@@ -1,61 +1,180 @@
-# ISO 27001 Security Controls
+# ISO 27001 Sicherheitsmaßnahmen
 
-## Project Overview
+## 1. Projektübersicht
 
-This project demonstrates the implementation of
-information security controls based on ISO/IEC 27001:2022.
+Dieses Dokument beschreibt die beispielhafte
+Auswahl und Planung von Sicherheitsmaßnahmen
+auf Grundlage der ISO/IEC 27001:2022.
 
-## Objective
+Die Maßnahmen werden anhand fiktiver
+Informationssicherheitsrisiken ausgewählt.
 
-The objective of this project is to identify,
-implement, and document security controls
-to reduce information security risks.
+Es handelt sich um ein Lernprojekt.
+Die Sicherheitsmaßnahmen wurden nicht
+in einer realen Unternehmensumgebung umgesetzt.
 
-## Security Control Categories
+## 2. Unternehmensszenario
 
-1. Organizational Controls
-2. People Controls
-3. Physical Controls
-4. Technological Controls
+**Unternehmen:** SecureTech GmbH (fiktiv)
 
-## Company Scenario
+**Branche:** IT-Dienstleistungen
 
-Company Name: SecureTech GmbH
+**Mitarbeitende:** 50
 
-Industry: IT Services
+## 3. Zielsetzung
 
-Number of Employees: 50
+Ziel dieses Projekts ist es,
+Informationssicherheitsrisiken zu erkennen
+und geeignete Sicherheitsmaßnahmen
+auszuwählen und zu dokumentieren.
 
-## Identified Security Risks
+Die geplanten Maßnahmen sollen
+die Vertraulichkeit, Integrität und
+Verfügbarkeit von Informationen schützen.
 
-### Risk 1: Phishing Attacks
-Employees may receive malicious emails.
+## 4. Kategorien der Sicherheitsmaßnahmen
 
-### Risk 2: Weak Passwords
-Employees may use weak passwords.
+Die ISO/IEC 27001:2022 unterscheidet
+im Anhang A vier Kategorien:
 
-### Risk 3: Unauthorized Access
-Unauthorized users may access company systems.
+1. Organisatorische Maßnahmen
+2. Personenbezogene Maßnahmen
+3. Physische Maßnahmen
+4. Technologische Maßnahmen
 
-## Proposed Security Controls
+## 5. Identifizierte Sicherheitsrisiken
 
-### Control 1: Security Awareness Training
-ISO 27001 Annex A: 6.3
+### Risiko 1: Phishing-Angriffe
 
-Action: Provide security awareness training to employees.
+Mitarbeitende können betrügerische
+E-Mails erhalten und dadurch
+Zugangsdaten unbeabsichtigt weitergeben.
 
-Status: Planned
+### Risiko 2: Schwache Passwörter
 
-### Control 2: Access Control
-ISO 27001 Annex A: 5.15
+Schwache oder mehrfach verwendete
+Passwörter können unbefugte Zugriffe
+auf Benutzerkonten erleichtern.
 
-Action: Restrict access to authorized users.
+### Risiko 3: Unbefugter Zugriff
 
-Status: Planned
+Unzureichende Zugriffsbeschränkungen
+können dazu führen, dass Personen
+auf nicht autorisierte Informationen zugreifen.
 
-### Control 3: Secure Authentication
-ISO 27001 Annex A: 8.5
+## 6. Auswahl der Sicherheitsmaßnahmen
 
-Action: Implement multi-factor authentication (MFA).
+Die Auswahl geeigneter Maßnahmen
+erfolgt auf Grundlage der identifizierten Risiken.
 
-Status: Planned
+Für dieses Lernprojekt werden drei
+Sicherheitsmaßnahmen aus Anhang A betrachtet.
+
+Die tatsächliche Eignung und Wirksamkeit
+müsste in einer realen Organisation
+gesondert geprüft werden.
+
+## 7. Geplante ISO 27001 Sicherheitsmaßnahmen
+
+### Maßnahme 1: Informationssicherheitsbewusstsein und Schulung
+
+**ISO/IEC 27001:2022:** Anhang A.6.3
+
+**Kategorie:** Personenbezogene Maßnahmen
+
+**Zugeordnetes Risiko:** Phishing-Angriffe
+
+**Ziel:**
+Das Sicherheitsbewusstsein der Mitarbeitenden
+verbessern und Phishing-Risiken reduzieren.
+
+**Geplante Umsetzung:**
+
+- Regelmäßige Phishing-Schulungen anbieten
+- Verdächtige E-Mails erkennen lernen
+- Sicheren Umgang mit Links und Anhängen vermitteln
+- Meldeverfahren für Sicherheitsvorfälle erklären
+
+**Mögliche Nachweise:**
+
+- Schulungsplan
+- Teilnahmebestätigungen
+- Dokumentierte Schulungsinhalte
+
+**Umsetzungsstatus:** Geplant
+
+### Maßnahme 2: Zugriffskontrolle
+
+**ISO/IEC 27001:2022:** Anhang A.5.15
+
+**Kategorie:** Organisatorische Maßnahmen
+
+**Zugeordnetes Risiko:** Unbefugter Zugriff
+
+**Ziel:**
+Den Zugriff auf Unternehmensinformationen
+auf berechtigte Personen beschränken.
+
+**Geplante Umsetzung:**
+
+- Zugriffsregeln dokumentieren
+- Berechtigungen nach Aufgaben vergeben
+- Das Least-Privilege-Prinzip berücksichtigen
+- Zugriffsberechtigungen regelmäßig überprüfen
+
+**Mögliche Nachweise:**
+
+- Zugriffsrichtlinie
+- Berechtigungsmatrix
+- Dokumentierte Zugriffsüberprüfungen
+
+**Umsetzungsstatus:** Geplant
+
+### Maßnahme 3: Sichere Authentifizierung
+
+**ISO/IEC 27001:2022:** Anhang A.8.5
+
+**Kategorie:** Technologische Maßnahmen
+
+**Zugeordnetes Risiko:** Schwache Passwörter
+
+**Ziel:**
+Das Risiko unbefugter Kontoanmeldungen
+durch sichere Authentifizierungsverfahren reduzieren.
+
+**Geplante Umsetzung:**
+
+- Multi-Faktor-Authentifizierung (MFA) einführen
+- Starke und individuelle Passwörter vorsehen
+- Geeignete Authentifizierungsverfahren auswählen
+- Die Wirksamkeit der Anmeldungssicherheit überprüfen
+
+**Mögliche Nachweise:**
+
+- Dokumentierte Authentifizierungsrichtlinie
+- MFA-Konfiguration
+- Ergebnisse von Sicherheitsüberprüfungen
+
+**Umsetzungsstatus:** Geplant
+
+## 8. Fazit und Projektstatus
+
+Im Rahmen dieses Lernprojekts wurden
+drei Informationssicherheitsmaßnahmen
+aus ISO/IEC 27001:2022 Anhang A ausgewählt.
+
+Die Maßnahmen dienen der Reduzierung
+von Phishing-Risiken, schwachen
+Authentifizierungsverfahren und
+unbefugten Zugriffen.
+
+**Projektstatus:** Dokumentation abgeschlossen
+
+**Umsetzungsstatus der Maßnahmen:** Geplant
+
+Eine tatsächliche Implementierung und
+Wirksamkeitsprüfung wurde nicht durchgeführt.
+
+Die Dokumentation dient ausschließlich
+Lern- und Übungszwecken und stellt
+keinen Nachweis einer ISO-27001-Konformität dar.
