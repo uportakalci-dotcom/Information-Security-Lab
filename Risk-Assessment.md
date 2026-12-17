@@ -26,37 +26,57 @@ vertrauliche Unternehmensinformationen erhalten.
 
 ## 3. Risikobewertung
 
-**Eintrittswahrscheinlichkeit:** Hoch
-
-**Schadensausmaß:** Hoch
-
-**Risikostufe:** Hoch
-
-**Begründung:**
-Ein schwaches Passwort kann das Risiko eines
-unbefugten Zugriffs erhöhen.
-
-Bei einem erfolgreichen Angriff könnten
-vertrauliche Informationen offengelegt werden.
-
-Die Bewertung ist beispielhaft und wurde
-nicht anhand realer Unternehmensdaten validiert.
-
 ### Bewertungsmethode
 
 Für dieses Lernprojekt wird eine vereinfachte
-qualitative Risikobewertung verwendet.
+qualitative Risikobewertung mit drei Stufen verwendet.
 
-Es werden drei Bewertungsstufen verwendet:
-
-- Niedrig
-- Mittel
-- Hoch
-
-Die Risikoeinstufung berücksichtigt:
+Die Bewertung berücksichtigt zwei Faktoren:
 
 1. Eintrittswahrscheinlichkeit
 2. Schadensausmaß
+
+### Bewertung der Eintrittswahrscheinlichkeit
+
+| Stufe | Wert | Beschreibung |
+|---|---|---|
+| Niedrig | 1 | Ein Eintritt wird im Szenario als wenig wahrscheinlich eingeschätzt. |
+| Mittel | 2 | Ein Eintritt wird im Szenario als möglich eingeschätzt. |
+| Hoch | 3 | Ein Eintritt wird im Szenario als wahrscheinlich eingeschätzt. |
+
+### Bewertung des Schadensausmaßes
+
+| Stufe | Wert | Beschreibung |
+|---|---|---|
+| Niedrig | 1 | Geringe Auswirkungen auf Unternehmensinformationen oder Prozesse. |
+| Mittel | 2 | Spürbare, aber begrenzte Auswirkungen. |
+| Hoch | 3 | Erhebliche Auswirkungen auf vertrauliche Informationen oder wichtige Geschäftsprozesse. |
+
+### Berechnung der Risikostufe
+
+Der Risikowert wird durch Multiplikation
+der beiden Bewertungswerte ermittelt.
+
+**Risikowert = Eintrittswahrscheinlichkeit × Schadensausmaß**
+
+Für dieses Lernprojekt gelten folgende Risikostufen:
+
+| Risikowert | Risikostufe |
+|---|---|
+| 1–2 | Niedrig |
+| 3–4 | Mittel |
+| 6–9 | Hoch |
+
+Die Risikostufen und Grenzwerte
+wurden ausschließlich für dieses
+fiktive Lernprojekt festgelegt.
+
+Sie stellen keine allgemein
+verbindlichen ISO-27001-Grenzwerte dar.
+
+Eine tatsächliche Organisation müsste
+zusätzlich eigene Risikoakzeptanzkriterien
+definieren und genehmigen lassen.
 
 ### Bewertung des Risikos RISK-001
 
@@ -66,7 +86,13 @@ Schadensausmaß: Hoch
 
 Gesamtrisiko: Hoch
 
-Begründung:
+**Risikowert:** 3 × 3 = 9
+
+Der berechnete Risikowert beträgt 9
+und liegt damit im hohen Risikobereich
+der festgelegten Bewertungsmethode.
+
+**Begründung:**
 
 Im fiktiven Szenario wird angenommen,
 dass ein schwaches Passwort die
