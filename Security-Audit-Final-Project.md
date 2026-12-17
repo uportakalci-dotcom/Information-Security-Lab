@@ -2,16 +2,11 @@
 
 ## 1. Projektübersicht
 
-Dieses Dokument beschreibt eine simulierte
-Überprüfung der Informationssicherheitsdokumentation
-im fiktiven Unternehmen SecureTech GmbH.
+Dieses Dokument beschreibt eine simulierte, dokumentenbasierte Überprüfung der Informationssicherheit im fiktiven Unternehmen SecureTech GmbH.
 
-Das Abschlussprojekt basiert auf den zuvor
-erstellten Dokumentationen zu Risiken,
-Sicherheitsmaßnahmen und Sicherheitsprozessen.
+Das Abschlussprojekt basiert auf den zuvor erstellten Projektdokumentationen zu Informationssicherheitsrisiken, Sicherheitsmaßnahmen und Sicherheitsprozessen.
 
-Ziel ist es, mögliche Schwachstellen
-und Verbesserungspotenziale zu identifizieren.
+Ziel des Projekts ist es, anhand fiktiver Szenarien mögliche Schwachstellen und Verbesserungspotenziale zu identifizieren und zu dokumentieren.
 
 ## 2. Unternehmensinformationen
 
@@ -98,7 +93,7 @@ Prüfungen realer Unternehmenssysteme bestätigt.
 
 ### Feststellung 1: Fehlende Sicherheitsupdates
 
-**Feststellungs-ID:** AUD-001
+**Feststellungs-ID:** F-001
 
 **Zugehöriges Projekt:** Schwachstellenmanagement
 
@@ -129,7 +124,7 @@ ausnutzen und unbefugten Zugriff erhalten.
 
 ### Feststellung 2: Schwache Authentifizierung
 
-**Feststellungs-ID:** AUD-002
+**Feststellungs-ID:** F-002
 
 **Zugehöriges Projekt:** ISO 27001 Sicherheitsmaßnahmen
 
@@ -163,7 +158,7 @@ auf Unternehmensbenutzerkonten erhalten.
 
 ### Feststellung 3: Überprüfung von Zugriffsrechten
 
-**Feststellungs-ID:** AUD-003
+**Feststellungs-ID:** F-003
 
 **Zugehöriges Projekt:** Zugriffs- und Berechtigungsmanagement
 
@@ -200,19 +195,19 @@ formuliert.
 
 | Feststellungs-ID | Beschreibung | Risikostufe | Status |
 |---|---|---|---|
-| AUD-001 | Fehlende Sicherheitsupdates | Hoch | Offen |
-| AUD-002 | Schwache Authentifizierung | Mittel | Offen |
-| AUD-003 | Überprüfung von Zugriffsrechten | Mittel | Offen |
+| F-001 | Fehlende Sicherheitsupdates | Hoch | Offen-Simuliert |
+| F-002 | Schwache Authentifizierung | Mittel | Offen-Simuliert |
+| F-003 | Überprüfung von Zugriffsrechten | Mittel | Offen-Simuliert |
 
 ### Zusammenfassung
 
 **Anzahl der Feststellungen:** 3
 
-**Hohes Risiko:** 1
+**Feststellungen Hohem Risiko:** 1
 
-**Mittleres Risiko:** 2
+**Feststellungen mit Mittlerem Risiko:** 2
 
-**Niedriges Risiko:** 0
+**Feststellungen mit Niedrigem Risiko:** 0
 
 Alle Bewertungen beziehen sich ausschließlich
 auf die fiktiven Szenarien dieses Lernprojekts.
@@ -225,7 +220,7 @@ vorgeschlagen.
 
 ### Korrekturmaßnahme 1: Patch-Management
 
-**Feststellungs-ID:** AUD-001
+**Feststellungs-ID:** F-001
 
 **Verantwortlich:** IT-Administration
 
@@ -239,7 +234,7 @@ der Aktualisierung überprüfen.
 
 ### Korrekturmaßnahme 2: Sichere Authentifizierung
 
-**Feststellungs-ID:** AUD-002
+**Feststellungs-ID:** F-002
 
 **Verantwortlich:** IT-Sicherheitsteam
 
@@ -253,7 +248,7 @@ für geeignete Benutzerkonten einführen.
 
 ### Korrekturmaßnahme 3: Berechtigungsmanagement
 
-**Feststellungs-ID:** AUD-003
+**Feststellungs-ID:** F-003
 
 **Verantwortlich:** IT-Administration
 und zuständige Fachabteilungen
@@ -267,6 +262,8 @@ Berechtigungen entziehen.
 **Umsetzungsstatus:** Geplant
 
 ### Nachverfolgung der Maßnahmen
+
+Im Rahmen der Nachverfolgung sollen auch die möglichen Ursachen der festgestellten Schwachstellen analysiert und bei der Planung der Korrekturmaßnahmen berücksichtigt werden.
 
 Nach einer tatsächlichen Umsetzung
 müssten die Maßnahmen überprüft werden.
