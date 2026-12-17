@@ -63,3 +63,36 @@ Status: Planned
 
 This project is a documentation exercise.
 No access permissions have been configured in a real company.
+
+## Access Control Matrix
+
+The following matrix defines access permissions
+for different employee roles.
+
+| Role | IT Systems | HR Records | Business Applications |
+|------|------------|------------|-----------------------|
+| IT Administrator | Admin | No Access | User |
+| HR Employee | No Access | Read/Write | User |
+| Regular Employee | No Access | No Access | User |
+
+## Access Permission Definitions
+
+### Admin
+Full administrative access to authorized systems.
+
+### Read/Write
+Permission to view and modify authorized information.
+
+### User
+Standard access to approved applications.
+
+### No Access
+Access is not permitted.
+
+## Access Control Review
+
+Access permissions should be reviewed regularly
+to ensure employees have only the permissions
+required for their job responsibilities.
+
+Status: Planned
