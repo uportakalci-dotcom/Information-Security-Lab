@@ -156,7 +156,7 @@ auf Unternehmensbenutzerkonten erhalten.
 
 **Status:** Offen - Simuliert
 
-### Feststellung 3: Überprüfung von Zugriffsrechten
+### Feststellung 3: Unzureichende Überprüfung von Zugriffsrechten
 
 **Feststellungs-ID:** F-003
 
@@ -195,19 +195,19 @@ formuliert.
 
 | Feststellungs-ID | Beschreibung | Risikostufe | Status |
 |---|---|---|---|
-| F-001 | Fehlende Sicherheitsupdates | Hoch | Offen-Simuliert |
-| F-002 | Schwache Authentifizierung | Mittel | Offen-Simuliert |
-| F-003 | Überprüfung von Zugriffsrechten | Mittel | Offen-Simuliert |
+| F-001 | Fehlende Sicherheitsupdates | Hoch | Offen - Simuliert |
+| F-002 | Schwache Authentifizierung | Mittel | Offen - Simuliert|
+| F-003 | Unzureichende Überprüfung von Zugriffsrechten | Mittel | Offen - Simuliert|
 
 ### Zusammenfassung
 
 **Anzahl der Feststellungen:** 3
 
-**Feststellungen Hohem Risiko:** 1
+**Feststellungen mit hohem Risiko:** 1
 
-**Feststellungen mit Mittlerem Risiko:** 2
+**Feststellungen mit mittlerem Risiko:** 2
 
-**Feststellungen mit Niedrigem Risiko:** 0
+**Feststellungen mit niedrigem Risiko:** 0
 
 Alle Bewertungen beziehen sich ausschließlich
 auf die fiktiven Szenarien dieses Lernprojekts.

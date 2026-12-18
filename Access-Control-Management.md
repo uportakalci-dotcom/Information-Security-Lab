@@ -103,7 +103,7 @@ entsprechender Freigabe vergeben werden.
 
 ## 8. Projektstatus
 
-**Dokumentationsstatus:** In Bearbeitung
+**Dokumentationsstatus:** Abgeschlossen
 
 **Umsetzungsstatus:** Geplant
 
